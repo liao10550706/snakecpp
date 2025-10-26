@@ -262,6 +262,7 @@ void Snake::set_direction(int dir)
 	if (dir - save_direction != 2 && dir - save_direction != -2) 
 	{
 		snake_direction = dir;
+
 	}
 	
 }
